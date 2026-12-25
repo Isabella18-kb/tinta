@@ -1,26 +1,30 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* Visual identity: pink canvas, black terminal windows, cyan accents, square corners. */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-pink: #ff2d78;
+  --color-cyan: #00e5cc;
+  --color-ink: #000000;
+  --color-surface: #0a0008;
+  --color-text: #f0e8f4;
+  --color-muted: rgb(240 232 244 / 0.45);
+  --font-display: var(--font-orbitron);
+  --font-mono: var(--font-share-tech-mono);
+  --shadow-window: 6px 6px 0 #000, 0 0 40px rgb(255 45 120 / 0.5);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-pink);
+  color: var(--color-text);
+  font-family: var(--font-mono), "Courier New", monospace;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #000;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-cyan);
 }
